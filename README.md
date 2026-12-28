@@ -31,13 +31,16 @@ The online learning platform course service is a REST API developed using Node.j
 
 ## API Endpoints
 
+Interactive API documentation is available at [`/api-docs`](http://localhost:4002/api-docs) while the service is running. The OpenAPI specification is available at `/api-docs.json`. Use the **Authorize** button in Swagger UI to provide a bearer JWT for course endpoints.
+
 | Method | Endpoint          | Description       |
 | ------ | ----------------- | ----------------- |
 | GET    | `/api/course`     | Get course list   |
 | GET    | `/api/course/:id` | Get course by ID  |
 | POST   | `/api/course`     | Create a course   |
 | PATCH  | `/api/course`     | Update a course   |
-| GET    | `health`          | healthcheck route |
+| GET    | `/health`         | Service health check |
+| GET    | `/db-health`      | Database health check |
 
 ## Scripts
 * Launch the project after build: `yarn start`
